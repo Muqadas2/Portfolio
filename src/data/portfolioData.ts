@@ -6,6 +6,7 @@ export const personalInfo = {
   tagline: "Building scalable AI-native products, edge deep learning pipelines, and robust backend systems.",
   github: "https://github.com/Muqadas2",
   linkedin: "https://www.linkedin.com/in/muqadas-zahra-404891283/",
+  upwork: "https://www.upwork.com/freelancers/1muqadaszahra?mp_source=share",
   email: "muqadas.zahra300@gmail.com",
 };
 

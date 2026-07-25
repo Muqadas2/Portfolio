@@ -1,8 +1,9 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowUpRight, Mail } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { SiUpwork, SiGmail } from "react-icons/si";
 import { personalInfo, stats } from "@/data/portfolioData";
 
 export default function Hero() {
@@ -67,14 +68,17 @@ export default function Hero() {
             Get In Touch
           </a>
           <div className="flex items-center gap-3 ml-0 sm:ml-4 border-l border-zinc-800 sm:pl-6 pt-2 sm:pt-0">
-            <a href={personalInfo.github} target="_blank" rel="noreferrer" className="p-2.5 text-zinc-400 hover:text-white rounded-lg bg-zinc-900/50 border border-zinc-800 hover:bg-zinc-800 transition-colors">
-              <FaGithub className="w-5 h-5" />
+            <a href={personalInfo.github} target="_blank" rel="noreferrer" className="p-2.5 rounded-lg bg-zinc-900/50 border border-zinc-800 hover:bg-zinc-800 transition-colors">
+              <FaGithub className="w-5 h-5 text-white" />
             </a>
-            <a href={personalInfo.linkedin} target="_blank" rel="noreferrer" className="p-2.5 text-zinc-400 hover:text-white rounded-lg bg-zinc-900/50 border border-zinc-800 hover:bg-zinc-800 transition-colors">
-              <FaLinkedin className="w-5 h-5" />
+            <a href={personalInfo.linkedin} target="_blank" rel="noreferrer" className="p-2.5 rounded-lg bg-zinc-900/50 border border-zinc-800 hover:bg-zinc-800 transition-colors">
+              <FaLinkedin className="w-5 h-5 text-[#0A66C2]" />
             </a>
-            <a href={`mailto:${personalInfo.email}`} className="p-2.5 text-zinc-400 hover:text-white rounded-lg bg-zinc-900/50 border border-zinc-800 hover:bg-zinc-800 transition-colors">
-              <Mail className="w-5 h-5" />
+            <a href={personalInfo.upwork} target="_blank" rel="noreferrer" className="p-2.5 rounded-lg bg-zinc-900/50 border border-zinc-800 hover:bg-zinc-800 transition-colors">
+              <SiUpwork className="w-5 h-5 text-[#14A800]" />
+            </a>
+            <a href={`mailto:${personalInfo.email}`} className="p-2.5 rounded-lg bg-zinc-900/50 border border-zinc-800 hover:bg-zinc-800 transition-colors">
+              <SiGmail className="w-5 h-5 text-[#EA4335]" />
             </a>
           </div>
         </motion.div>
