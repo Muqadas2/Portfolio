@@ -9,7 +9,6 @@ import { personalInfo, stats } from "@/data/portfolioData";
 export default function Hero() {
   return (
     <section className="pt-24 pb-16 md:pt-32 md:pb-24 border-b border-zinc-800/60">
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[300px] bg-emerald-500/10 blur-[120px] pointer-events-none -z-10 rounded-full" />
       <div className="max-w-5xl mx-auto px-6">
 
         {/* Top Tag & Status */}
@@ -68,6 +67,7 @@ export default function Hero() {
           >
             Get In Touch
           </a>
+          <br />
           <div className="flex items-center gap-3 ml-0 sm:ml-4 border-l border-zinc-800 sm:pl-6 pt-2 sm:pt-0">
             <a href={personalInfo.github} target="_blank" rel="noreferrer" className="p-2.5 rounded-lg bg-zinc-900/50 border border-zinc-800 hover:bg-zinc-800 transition-colors">
               <FaGithub className="w-5 h-5 text-white" />

@@ -1,4 +1,5 @@
-import Hero from "@/components/Hero";
+"use client";
+
 import Specializations from "@/components/Specializations";
 import Projects from "@/components/Projects";
 import Publications from "@/components/Publications";
