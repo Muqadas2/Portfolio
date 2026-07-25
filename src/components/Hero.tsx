@@ -9,10 +9,11 @@ import { personalInfo, stats } from "@/data/portfolioData";
 export default function Hero() {
   return (
     <section className="pt-24 pb-16 md:pt-32 md:pb-24 border-b border-zinc-800/60">
+      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[300px] bg-emerald-500/10 blur-[120px] pointer-events-none -z-10 rounded-full" />
       <div className="max-w-5xl mx-auto px-6">
-        
+
         {/* Top Tag & Status */}
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
@@ -34,12 +35,12 @@ export default function Hero() {
             {personalInfo.name}
           </h1>
           <p className="text-xl sm:text-2xl font-mono text-zinc-400 mb-6">
-            / {personalInfo.title}
+            {personalInfo.title}
           </p>
         </motion.div>
 
         {/* Tagline / Bio Hook */}
-        <motion.p 
+        <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.2 }}
@@ -49,7 +50,7 @@ export default function Hero() {
         </motion.p>
 
         {/* Action Buttons & Links */}
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.3 }}
@@ -84,7 +85,7 @@ export default function Hero() {
         </motion.div>
 
         {/* Quick Stats Grid (Majd-style proof points) */}
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.4 }}

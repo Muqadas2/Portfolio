@@ -1,13 +1,12 @@
-"use client";
-
 import { motion } from "framer-motion";
 import { projects } from "@/data/portfolioData";
 import { ExternalLink, ArrowUpRight } from "lucide-react";
-import { FaGithub } from "react-icons/fa";
+import { FaGithub as Github } from "react-icons/fa";
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-20 border-b border-zinc-800/60">
+    <section className="relative pt-24 pb-16 md:pt-32 md:pb-24 border-b border-zinc-800/60">
+      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[300px] bg-emerald-500/10 blur-[120px] pointer-events-none -z-10 rounded-full" />
       <div className="max-w-5xl mx-auto px-6">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
           <div>
@@ -37,28 +36,20 @@ export default function Projects() {
                     {project.subtitle}
                   </span>
                   <div className="flex items-center gap-2">
-                    {project.githubLink && (
-                      <a
-                        href={project.githubLink}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="text-zinc-500 hover:text-white transition-colors"
-                        aria-label="GitHub Repository"
-                      >
-                        <FaGithub className="w-4 h-4" />
-                      </a>
-                    )}
-                    {project.liveLink && (
-                      <a
-                        href={project.liveLink}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="text-zinc-500 hover:text-white transition-colors"
-                        aria-label="Live Demo"
-                      >
-                        <ArrowUpRight className="w-4 h-4" />
-                      </a>
-                    )}
+                {project.githubLink && (
+                  <a href={project.githubLink} target="_blank" rel="noreferrer"
+                     className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-800/80 border border-zinc-700/60 text-xs text-zinc-300 hover:text-white hover:bg-zinc-700 transition-all">
+                    <Github className="w-3.5 h-3.5" />
+                    <span>Code</span>
+                  </a>
+                )}
+                {project.liveLink && (
+                  <a href={project.liveLink} target="_blank" rel="noreferrer"
+                    className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono bg-emerald-950/40 text-emerald-400 border border-emerald-500/30 backdrop-blur-md">
+                    <ExternalLink className="w-3.5 h-3.5" />
+                    <span>Live Demo</span>
+                  </a>
+                )}
                   </div>
                 </div>
 
